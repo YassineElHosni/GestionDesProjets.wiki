@@ -8,3 +8,5 @@ usefullinks:
 * https://en.wikipedia.org/wiki/Class_diagram
 * https://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-classes#fig_ex_agregation
 * http://infocenter.sybase.com/help/topic/com.sybase.infocenter.dc31020.1650/doc/pdf/modelisation_processus_metiers.pdf
+* https://stackoverflow.com/questions/26028227/laravel-multiple-tables-per-migration
+
