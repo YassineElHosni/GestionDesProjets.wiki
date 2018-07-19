@@ -11,3 +11,6 @@
 * [Laravel Edit Colums...](https://laravel.com/docs/4.2/schema#introduction)
 * [Table Pivot](https://www.youtube.com/watch?v=akKWC_vP7sE)
 * [Eloquent Relationships Many to Many](https://laravel.com/docs/5.6/eloquent-relationships#many-to-many)
+
+
+* **IMPORTANT** 🥇 [Why Use Migration](https://laravel.io/forum/02-23-2015-why-use-migration)
