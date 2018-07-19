@@ -1,6 +1,7 @@
-Welcome to the GestionDesProjets wiki!
+GestionDesProjets wiki!
 
-
+keywords:
+* **"doctrine/dbal": "v2.5"**
 usefullinks:
 
 * [GIT Guide]( http://rogerdudler.github.io/git-guide/)
@@ -9,10 +10,6 @@ usefullinks:
 * [Diagramme Classes...2](https://laurent-audibert.developpez.com/Cours-UML/?page=diagramme-classes#fig_ex_agregation)
 * [Modelisation Processus Metiers](http://infocenter.sybase.com/help/topic/com.sybase.infocenter.dc31020.1650/doc/pdf/modelisation_processus_metiers.pdf)
 * [Laravel Multiple Tables Per Migration](https://stackoverflow.com/questions/26028227/laravel-multiple-tables-per-migration)
-
 * [Laravel Edit Colums...](https://laravel.com/docs/4.2/schema#introduction)
-
-* **"doctrine/dbal": "v2.5"**
-
 * [Table Pivot](https://www.youtube.com/watch?v=akKWC_vP7sE)
 * [Eloquent Relationships Many to Many](https://laravel.com/docs/5.6/eloquent-relationships#many-to-many)
