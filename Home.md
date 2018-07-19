@@ -14,5 +14,5 @@ usefullinks:
 
 * **"doctrine/dbal": "v2.5"**
 
-* [Table Pivo](https://www.youtube.com/watch?v=akKWC_vP7sE)
+* [Table Pivot](https://www.youtube.com/watch?v=akKWC_vP7sE)
 * [Eloquent Relationships Many to Many](https://laravel.com/docs/5.6/eloquent-relationships#many-to-many)
