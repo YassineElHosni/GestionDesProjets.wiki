@@ -1,3 +1,5 @@
+
+* **IMPORTANT** 🥇 [Why Use Migration](https://laravel.io/forum/02-23-2015-why-use-migration)
 ### keywords:
 * `"doctrine/dbal": "v2.5"`
 ### usefullinks:
@@ -13,4 +15,3 @@
 * [Eloquent Relationships Many to Many](https://laravel.com/docs/5.6/eloquent-relationships#many-to-many)
 
 
-* **IMPORTANT** 🥇 [Why Use Migration](https://laravel.io/forum/02-23-2015-why-use-migration)
