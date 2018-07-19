@@ -1,5 +1,5 @@
 
-# database/factory/modelfactory.php
+# database\factories\ModelFactory.php
 $factory->define(App\Project::class, function (Faker\Generator $faker) {
 
     return [
