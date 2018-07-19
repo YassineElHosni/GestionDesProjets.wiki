@@ -1,5 +1,3 @@
-GestionDesProjets wiki!
-
 ### keywords:
 * `"doctrine/dbal": "v2.5"`
 ### usefullinks:
