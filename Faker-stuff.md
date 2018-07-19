@@ -14,7 +14,7 @@
     ];
 });`
 
-## seeders...
+## Seeders...
 
 `$tasks = factory(App\Task::class, 3)->make();
 
