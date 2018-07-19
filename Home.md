@@ -10,3 +10,5 @@ usefullinks:
 * http://infocenter.sybase.com/help/topic/com.sybase.infocenter.dc31020.1650/doc/pdf/modelisation_processus_metiers.pdf
 * https://stackoverflow.com/questions/26028227/laravel-multiple-tables-per-migration
 
+* **"doctrine/dbal": "v2.5"**
+
