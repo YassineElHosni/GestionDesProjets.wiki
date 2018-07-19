@@ -1,6 +1,6 @@
 
 # database/factory/modelfactory.php
-`$factory->define(App\Project::class, function (Faker\Generator $faker) {
+$factory->define(App\Project::class, function (Faker\Generator $faker) {
 
     return [
 		'title' =>$faker->realText($maxNbChars = 100),
@@ -12,11 +12,11 @@
 		'stat' =>      $faker->randomElement(['en-cours','close']),
 		'comment' =>  $faker->text,
     ];
-});`
+});
 
 ## Seeders...
 
-`$tasks = factory(App\Task::class, 3)->make();
+$tasks = factory(App\Task::class, 3)->make();
 
 
 		for ($i=0; $i < 3; $i++) { 
@@ -27,5 +27,5 @@
 
 	    for ($i=0; $i < 3; $i++) { 
 	    	$projects[$i]->save();
-	    }`
+	    }
 
