@@ -1,8 +1,8 @@
 GestionDesProjets wiki!
 
-keywords:
-* **"doctrine/dbal": "v2.5"**
-usefullinks:
+### keywords:
+* `"doctrine/dbal": "v2.5"`
+### usefullinks:
 
 * [GIT Guide]( http://rogerdudler.github.io/git-guide/)
 * [Laravel 5 Guide](https://drive.google.com/file/d/1sJC9sPA5N1SKyfNkIZPKLnoAOnoFGkeJ/view)
