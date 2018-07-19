@@ -15,13 +15,14 @@ $factory->define(App\Project::class, function (Faker\Generator $faker) {
 });
 
 ## Seeders...
-
 $tasks = factory(App\Task::class, 3)->make();
 for ($i=0; $i < 3; $i++) { 
-   $tasks[$i]->save();
+	$tasks[$i]->save();
 }
 $projects = factory(App\Project::class, 5)->make();
+
+
 for ($i=0; $i < 3; $i++) { 
-   $projects[$i]->save();
+	$projects[$i]->save();
 }
 
