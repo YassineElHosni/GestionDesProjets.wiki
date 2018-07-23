@@ -18,3 +18,4 @@
 * [Foreign Key Constraints When to Use on Update and Delete](https://stackoverflow.com/questions/6720050/foreign-key-constraints-when-to-use-on-update-and-on-delete)
 * [Faker](https://github.com/fzaninotto/Faker#fakerprovidermiscellaneous)
 * [Faker Example](https://github.com/YassineElHosni/GestionDesProjets/wiki/Faker-stuff)
+* [what? compact?](https://www.quora.com/What-does-compact-do-in-Laravel)
