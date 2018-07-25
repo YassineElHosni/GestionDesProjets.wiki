@@ -19,3 +19,4 @@
 * [Faker](https://github.com/fzaninotto/Faker#fakerprovidermiscellaneous)
 * [Faker Example](https://github.com/YassineElHosni/GestionDesProjets/wiki/Faker-stuff)
 * [what? compact?](https://www.quora.com/What-does-compact-do-in-Laravel)
+* [Form select with both id and name](https://laracasts.com/discuss/channels/laravel/form-select-box-formselect?page=1)
