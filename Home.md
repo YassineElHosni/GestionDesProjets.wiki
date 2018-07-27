@@ -20,4 +20,5 @@
 * [Faker Example](https://github.com/YassineElHosni/GestionDesProjets/wiki/Faker-stuff)
 * [what? compact?](https://www.quora.com/What-does-compact-do-in-Laravel)
 * [Form select with both id and name](https://laracasts.com/discuss/channels/laravel/form-select-box-formselect?page=1)
-*  [form control](https://getbootstrap.com/docs/4.1/components/forms/#form-controls)
+* [form control](https://getbootstrap.com/docs/4.1/components/forms/#form-controls)
+* [usefull things about eloquent_laravel](https://stackoverflow.com/questions/21255508/select-the-first-10-rows-laravel-eloquent)
