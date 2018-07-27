@@ -23,3 +23,4 @@
 * [form control](https://getbootstrap.com/docs/4.1/components/forms/#form-controls)
 * [usefull things about eloquent_laravel](https://stackoverflow.com/questions/21255508/select-the-first-10-rows-laravel-eloquent)
 * [Font Awesome](https://fontawesome.com/icons?d=gallery)
+* [range inputs](https://getbootstrap.com/docs/4.1/components/forms/#range-inputs)
