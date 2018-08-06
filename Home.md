@@ -26,3 +26,4 @@
 * [Range inputs](https://getbootstrap.com/docs/4.1/components/forms/#range-inputs)
 * [Strtotime](http://php.net/manual/en/function.strtotime.php)
 * [Check and Radio Buttons](https://getbootstrap.com/docs/4.0/components/buttons/#checkbox-and-radio-buttons)
+* [DataTables](https://datatables.net/)
