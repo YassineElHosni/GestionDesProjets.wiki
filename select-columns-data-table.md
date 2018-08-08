@@ -1,1 +1,0 @@
-https://editor.datatables.net/examples/advanced/joinSelf.html
