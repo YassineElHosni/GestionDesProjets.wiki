@@ -27,5 +27,5 @@
 * [Strtotime](http://php.net/manual/en/function.strtotime.php)
 * [Check and Radio Buttons](https://getbootstrap.com/docs/4.0/components/buttons/#checkbox-and-radio-buttons)
 * [DataTables](https://datatables.net/)
-
+* [select/edit columns DataTables](https://editor.datatables.net/examples/advanced/joinSelf.html)
 ![the footer](http://exploremuscat.com/images/footer_img.png)
